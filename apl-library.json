@@ -1,0 +1,20 @@
+{
+  "name": "antithesis",
+  "package": "antithesis",
+  "version": "1.0.0",
+  "title": "مكتبة antithesis للغة APL",
+  "description": "مكتبة antithesis للغة APL. كلمات عربية للغة APL تلف حزمة antithesis.",
+  "entry": "antithesis_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "antithesis"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "antithesis"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-antithesis"
+}
